@@ -4,7 +4,7 @@ Third-year Computer Science student at Carleton University in Ottawa. Lately I'v
 
 ## ✨ Interests
 
-- Machine learning for health and genetics
+- Machine learning
 - Fraud and anomaly detection
 - Cybersecurity
 - Video games of all kinds
