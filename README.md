@@ -38,4 +38,4 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ## 📫 How to Reach me
-Email: nma225505@gmail.com | [LinkedIn](https://www.linkedin.com/in/nasria-a-452917442/)
+nma225505@gmail.com | [LinkedIn](https://www.linkedin.com/in/nasria-a-452917442/)
