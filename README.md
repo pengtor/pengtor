@@ -2,13 +2,15 @@
 
 Third-year Computer Science student at Carleton University. Lately I've been enjoying machine learning, mostly on health and fraud data: I've compared survival models on clinical datasets and built fraud detectors. I'm also getting into cybersecurity, and I'm interested in where it meets machine learning. On the side, I contribute to an open-source health data project.
 
-## ✨ Interests
+
+## ⛰️ Interests
 
 - Machine learning
 - Fraud and anomaly detection
 - Cybersecurity
 - Video games of all kinds
 - Hiking
+  
 
 ## 🛠️ Tech Stack
 
@@ -36,6 +38,7 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
 
 ## 📫 How to Reach me
 nma225505@gmail.com | [LinkedIn](https://www.linkedin.com/in/nasria-a-452917442/)
