@@ -1,6 +1,11 @@
+<h1 align="center">Hi, I'm Nasria 🌱</h1>
+<p align="center">
+  <a href="https://nalfalfa.com"><img src="https://img.shields.io/badge/Portfolio-nalfalfa.com-d6336c?style=for-the-badge" alt="Portfolio"></a>
+</p>
+
 ## 👋 About Me
 
-Third-year Computer Science student at Carleton University. Lately I've been enjoying machine learning, mostly on health and fraud data: I've compared survival models on clinical datasets and built fraud detectors. I'm also getting into cybersecurity, and I'm interested in where it meets machine learning. 
+Third-year Computer Science student at Carleton University. Lately I've been enjoying machine learning, mostly on health and fraud data: I've compared survival models on clinical datasets and built fraud detectors. I'm also getting into cybersecurity, and I'm interested in where it meets machine learning.
 
 ## ⛰️ Interests
 
@@ -9,7 +14,6 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 - Cybersecurity
 - Video games of all kinds
 - Hiking
-  
 
 ## 🛠️ Tech Stack
 
@@ -37,6 +41,9 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 ![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
+## 📫 How to Reach Me
 
-## 📫 How to Reach me
-nma225505@gmail.com | [LinkedIn](https://www.linkedin.com/in/nasria-a-452917442/)
+<a href="https://nalfalfa.com"><img src="https://img.shields.io/badge/Portfolio-d6336c?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/nasria-a-452917442/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/nasriaa"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+<a href="mailto:nma225505@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
