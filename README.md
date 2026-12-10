@@ -46,4 +46,4 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 <a href="https://nalfalfa.com"><img src="https://img.shields.io/badge/Portfolio-d6336c?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/nasria-a-452917442/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://www.kaggle.com/nasriaa"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="mailto:nma225505@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:nalfalfa2005@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
