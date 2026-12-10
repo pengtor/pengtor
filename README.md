@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nasria 🌱</h1>
+<h1 align="center">Hello, I'm Nasria 🌱</h1>
 <p align="center">
   <a href="https://nalfalfa.com"><img src="https://img.shields.io/badge/Portfolio-nalfalfa.com-d6336c?style=for-the-badge" alt="Portfolio"></a>
 </p>
