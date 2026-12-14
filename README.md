@@ -41,7 +41,7 @@ Third-year Computer Science student at Carleton University. Lately I've been enj
 ![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-## 📫 How to Reach Me
+## 📫 Contact
 
 <a href="https://nalfalfa.com"><img src="https://img.shields.io/badge/Portfolio-d6336c?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/nasria-a-452917442/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
