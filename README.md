@@ -7,7 +7,7 @@
 
 Third-year Computer Science student at Carleton University. Lately I've been enjoying machine learning, mostly on health and fraud data: I've compared survival models on clinical datasets and built fraud detectors. I'm also getting into cybersecurity, and I'm interested in where it meets machine learning.
 
-## ⛰️ Interests
+## ⛰️ Current Interests
 
 - Machine learning
 - Fraud and anomaly detection
